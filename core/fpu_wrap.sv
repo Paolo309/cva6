@@ -70,7 +70,8 @@ module fpu_wrap
           CVA6Cfg.XFVec && (CVA6Cfg.XF16 || CVA6Cfg.XF16ALT),
           1'b1,
           1'b1
-        }
+        },
+        default: '0
     };
 
     // Implementation (number of registers etc)
